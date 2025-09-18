@@ -1,5 +1,10 @@
-import { createApp } from 'vue'
-import './style.css'
-import App from './App.vue'
+import { createApp } from 'vue';
 
-createApp(App).mount('#app')
+import { router } from '@/app/router';
+import App from '@/app/ui/App.vue';
+
+import '@/assets/styles/main.scss';
+
+createApp(App)
+  .use(router)
+  .mount('#app');

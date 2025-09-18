@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@100..900&display=swap');
+
+:root {
+  // Colors
+  --color-main-bg: #F8F9FA;
+  --color-dark: #191919;
+  --color-dark-01: #1E1E1E;
+  --color-dark-01-20: #CFD1D4;
+  --color-dark-01-40: #9FA2AA;
+  --color-dark-01-60: #353535;
+  --color-dark-01-80: #2C2C2C;
+  --color-light-01-40: #EFEFEF;
+  --color-light-01-60: #F5F5F5;
+  --color-light-01-80: #FAFAFA;
+  --color-subtext: #5B6B79;
+  --color-border: #EFEFEF;
+  --color-popup-bg: #F8F9FA;
+  --color-select-hover: #EFEFEF;
+  --color-select-active: #e3e2e2;
+  --color-green: #38FE87;
+  --color-green-darken: #26f378;
+  --color-green-80: #4CB592;
+  --color-red-20: #F5BEBE;
+  --color-red-40: #EE9393;
+  --color-red-80: #E14747;
+  --color-red-100: #DC2626;
+  --color-blue-10: #E9F0FF;
+  --color-blue-80: #6293FF;
+  --color-input-border: var(--color-dark-01-20);
+  --color-input-border-focus: #9c9d9e;
+  --color-input-border-error: var(--color-red-100);
+  --color-notification-success: #B7FFD4;
+  --color-notification-error: var(--color-red-20);
+
+  // Typography
+  --text-white: #ffffff;
+
+  // Sizes
+  --sidebar-width-full: 260px;
+  --sidebar-width-minimized: 86px;
+  --header-height: 74px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+
+  font-family: "Public Sans", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--color-dark);
+
+  background-color: var(--color-main-bg);
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin-top: 0;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+p {
+  margin-bottom: 1em;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: all .3s ease;
+
+  &:hover {
+    color: var(--color-green);
+  }
+}
+
+input {
+  &:focus {
+    outline: none;
+  }
+}
+
+// Transitions
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.modal-enter-active,
+.modal-leave-active {
+  transition: all 0.3s ease-in-out;
+
+  .base-modal__container {
+    transition: all 0.3s ease-in-out;
+  }
+}
+
+.modal-enter-from,
+.modal-leave-to {
+  opacity: 0;
+
+  .base-modal__container {
+    transform: translateY(-30px);
+  }
+}
