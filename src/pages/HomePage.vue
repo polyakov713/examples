@@ -1,5 +1,10 @@
 <script setup lang="ts">
+import { ref } from 'vue';
+
 import PageLayoutDefault from '@/app/ui/PageLayoutDefault.vue';
+
+const inputValue = ref('');
+const inputMultValue = ref([]);
 </script>
 
 <template>
@@ -10,6 +15,7 @@ import PageLayoutDefault from '@/app/ui/PageLayoutDefault.vue';
           Buttons
         </h3>
         <div class="home-page__row">
+          <p>Type</p>
           <BaseButton>
             Confirm
           </BaseButton>
@@ -18,6 +24,7 @@ import PageLayoutDefault from '@/app/ui/PageLayoutDefault.vue';
           </BaseButton>
         </div>
         <div class="home-page__row">
+          <p>Size</p>
           <BaseButton size="sm">
             Small
           </BaseButton>
@@ -29,6 +36,7 @@ import PageLayoutDefault from '@/app/ui/PageLayoutDefault.vue';
           </BaseButton>
         </div>
         <div class="home-page__row">
+          <p>Color</p>
           <BaseButton color="default">
             Default
           </BaseButton>
@@ -40,12 +48,36 @@ import PageLayoutDefault from '@/app/ui/PageLayoutDefault.vue';
           </BaseButton>
         </div>
         <div class="home-page__row">
+          <p>Other</p>
           <BaseButton disabled>
             Disabled
           </BaseButton>
           <BaseButton rounded>
             Rounded
           </BaseButton>
+        </div>
+      </section>
+      <section class="home-page__section">
+        <h3 class="home-page__subtitle">
+          Inputs
+        </h3>
+        <div class="home-page__row">
+          <BaseInput
+            v-model="inputValue"
+            placeholder="Type something..."
+            clearable
+          />
+          <BaseInput
+            v-model="inputMultValue"
+            placeholder="Type values"
+            multiple
+            clearable
+          />
+          <BaseInput
+            v-model="inputValue"
+            placeholder="Type something..."
+            disabled
+          />
         </div>
       </section>
     </article>
