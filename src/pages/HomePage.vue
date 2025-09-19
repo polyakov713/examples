@@ -1,5 +1,10 @@
+<script setup lang="ts">
+import PageLayoutDefault from '@/app/ui/PageLayoutDefault.vue';
+</script>
+
 <template>
-  <article>
-    Home
-  </article>
+  <PageLayoutDefault title="Home">
+    <article class="home-page">
+    </article>
+  </PageLayoutDefault>
 </template>

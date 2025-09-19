@@ -56,10 +56,15 @@ const isSidebarMinimized = ref(false);
     height: 64px;
     padding: 8px;
     margin-bottom: 64px;
+
+    &:hover {
+      color: inherit;
+    }
   }
 
   &__logo {
     height: 26px;
+    font-size: 28px;
   }
 
   &__right-side {

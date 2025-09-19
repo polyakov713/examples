@@ -4,6 +4,8 @@ import { useRoute } from 'vue-router';
 import { vOnClickOutside } from '@vueuse/components';
 
 import IconChevron from '@/assets/icons/IconChevron.vue';
+import IconRules from '@/assets/icons/IconRules.vue';
+import IconBrands from '@/assets/icons/IconBrands.vue';
 
 interface NavConfigItem {
   name: string
@@ -23,11 +25,12 @@ const route = useRoute();
 const mainNavConfig: NavConfigItem[] = [
   {
     name: 'Rules',
+    icon: IconRules,
     children: [
       { name: 'Rules', link: '/rules' },
     ],
   },
-  { name: 'Brands', link: '/brands' },
+  { name: 'Brands', link: '/brands', icon: IconBrands },
 ];
 
 const hoveredItem = ref<string | null>(null);
