@@ -5,6 +5,13 @@ import PageLayoutDefault from '@/app/ui/PageLayoutDefault.vue';
 
 const inputValue = ref('');
 const inputMultValue = ref([]);
+
+const selectValue = ref(null);
+const selectOptions = [
+  { text: 'Option 1', value: 'option1' },
+  { text: 'Option 2', value: 'option2' },
+  { text: 'Option 3', value: 'option3' },
+];
 </script>
 
 <template>
@@ -77,6 +84,17 @@ const inputMultValue = ref([]);
             v-model="inputValue"
             placeholder="Type something..."
             disabled
+          />
+        </div>
+      </section>
+      <section class="home-page__section">
+        <h3 class="home-page__subtitle">
+          Selects
+        </h3>
+        <div class="home-page__row">
+          <BaseSelect
+            v-model="selectValue"
+            :options="selectOptions"
           />
         </div>
       </section>

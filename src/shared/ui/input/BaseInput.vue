@@ -240,6 +240,11 @@ function onDeleteItem(value: string) {
   &--disabled {
     color: #CFD1D4;
     pointer-events: none;
+    background-color: var(--color-light-01-80);
+
+    .base-input__input {
+      background-color: var(--color-light-01-80);
+    }
   }
 
   &--block {
