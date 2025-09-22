@@ -5,6 +5,7 @@ import { useForm, useFieldArray } from 'vee-validate';
 import { convertToNestedObject } from '@/shared/utils/data-structures';
 
 import { RuleConditionsEditor } from '@/features/rules/conditions-editor';
+import { RuleActionsEditor } from '@/features/rules/actions-editor';
 
 import {
   ruleSchema,
@@ -94,6 +95,10 @@ const onSubmit = handleSubmit(formData => {
     <RuleConditionsEditor
       v-model="conditions"
       :errors="nestedErrors.conditions"
+    />
+    <RuleActionsEditor
+      v-model="actions"
+      :errors="nestedErrors.actions"
     />
   </BaseForm>
 </template>

@@ -11,6 +11,7 @@ export function useCreateRule() {
   const { mutate, loading, error } = useMutation(CREATE_RULE_MUTATION);
 
   async function createRule(formData: any) {
+    console.log('createRule: formData', formData);
     try {
       const response = await mutate({ input: formData });
 

@@ -41,3 +41,8 @@ export interface ConditionGroupErrors {
   items?: ConditionErrors[]
   groups?: ConditionGroupErrors[]
 }
+
+export interface RuleActionErrors {
+  name?: string
+  data?: string
+}
