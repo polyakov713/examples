@@ -156,7 +156,7 @@ function onClickOption(optionValue: SelectOptionValue) {
 
 <template>
   <div
-    ref="rootEl"
+    ref="root"
     class="base-select"
     :class="classes"
   >

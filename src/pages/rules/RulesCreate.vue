@@ -3,8 +3,9 @@ import { useRouter } from 'vue-router';
 
 import PageLayoutDefault from '@/app/ui/PageLayoutDefault.vue';
 
-import { RuleForm, type RuleFormData } from '@/entities/rule';
+import { type RuleFormData } from '@/entities/rule';
 import { useCreateRule } from '@/features/rules/create';
+import { RuleForm } from '@/widgets/rule-form';
 
 const router = useRouter();
 

@@ -30,3 +30,14 @@ export interface RuleFormData {
   conditions: ConditionsGroup[]
   actions: RuleAction[]
 }
+
+export interface ConditionErrors {
+  subject?: string
+  operator?: string
+  value?: string
+}
+
+export interface ConditionGroupErrors {
+  items?: ConditionErrors[]
+  groups?: ConditionGroupErrors[]
+}

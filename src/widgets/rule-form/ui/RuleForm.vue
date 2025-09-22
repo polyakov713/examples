@@ -4,8 +4,16 @@ import { useForm, useFieldArray } from 'vee-validate';
 
 import { convertToNestedObject } from '@/shared/utils/data-structures';
 
-import { ruleSchema, createEmptyConditionGroup, createEmptyAction } from '../helpers';
-import { type RuleFormData, type ConditionsGroup, type RuleAction } from '../types';
+import { RuleConditionsEditor } from '@/features/rules/conditions-editor';
+
+import {
+  ruleSchema,
+  createEmptyConditionGroup,
+  createEmptyAction,
+  type RuleFormData,
+  type ConditionsGroup,
+  type RuleAction,
+} from '@/entities/rule';
 
 interface Props {
   isLoading?: boolean
@@ -83,5 +91,9 @@ const onSubmit = handleSubmit(formData => {
         required
       />
     </BaseFormRow>
+    <RuleConditionsEditor
+      v-model="conditions"
+      :errors="nestedErrors.conditions"
+    />
   </BaseForm>
 </template>

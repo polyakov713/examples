@@ -1,4 +1,4 @@
-export { default as RuleForm } from './ui/RuleForm.vue';
+export { ruleSchema, createEmptyConditionGroup, createEmptyCondition, createEmptyAction } from './helpers';
 
 export * from './mutations';
 export * from './types';
