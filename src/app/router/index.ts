@@ -12,6 +12,7 @@ const routes = [
     component: RulesRoot,
     children: [
       { path: '', component: () => import('@/pages/rules/RulesList.vue') },
+      { path: 'create', component: () => import('@/pages/rules/RulesCreate.vue') },
     ]
   },
 ];
