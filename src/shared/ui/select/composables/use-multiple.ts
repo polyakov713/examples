@@ -9,7 +9,7 @@ import type { SelectOptionValue } from '../types';
 export function useMultiple(model: ModelRef<SelectOptionValue | SelectOptionValue[]>, multiple: Ref<boolean>) {
   // Update model value after change multiple property
   watch(
-    () => multiple,
+    multiple,
     (newMultiple) => {
       if (newMultiple) {
         if (!Array.isArray(model.value)) {

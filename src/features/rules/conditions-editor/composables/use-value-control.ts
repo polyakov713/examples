@@ -7,7 +7,7 @@ export function useValueControl(subjectId: Ref<string | undefined | null>, opera
   const subject = computed(() => CONDITION_SUBJECTS.find((item) => item.value === subjectId.value));
 
   const valueControl = computed<ConditionValueControl | null>(() => {
-    if (operator.value === ConditionOperator.IsNull) {
+    if ([ConditionOperator.IsNull, ConditionOperator.IsNotNull].includes(operator.value as ConditionOperator)) {
       return null;
     }
 

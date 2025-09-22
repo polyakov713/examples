@@ -89,7 +89,6 @@ const onSubmit = handleSubmit(formData => {
         id="description"
         placeholder="Description"
         horizontal
-        required
       />
     </BaseFormRow>
     <RuleConditionsEditor
